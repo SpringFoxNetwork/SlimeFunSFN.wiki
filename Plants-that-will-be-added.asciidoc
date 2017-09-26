@@ -79,5 +79,3 @@ Plants that will be added (Editable).
 
 ...
 There can be more!
-But until Then!
-YOU SHALL NOT PASS!
