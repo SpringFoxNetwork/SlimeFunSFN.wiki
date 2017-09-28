@@ -1,1 +1,1 @@
-Welcome to the ExoticGardenPlus wiki!
+Welcome to the SFN SlimeFun wiki!
